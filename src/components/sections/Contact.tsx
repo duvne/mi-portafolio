@@ -28,11 +28,11 @@ const contactMethods = [
 
 export function Contact() {
   return (
-    <section id="contact" className="bg-slate-950 px-4 py-16 text-white sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-4xl rounded-2xl border border-cyan-300/20 bg-slate-900 px-6 py-10 text-center shadow-xl shadow-cyan-950/20 sm:px-10">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-cyan-300">Hablemos</p>
+    <section id="contact" className="bg-negro-suave px-4 py-16 text-texto sm:px-6 lg:px-8">
+      <div data-reveal className="mx-auto max-w-4xl rounded-2xl border border-borde bg-superficie px-6 py-10 text-center shadow-xl shadow-black/20 sm:px-10">
+        <p className="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-acento">Hablemos</p>
         <h2 className="mb-4 text-3xl font-bold">Contacto</h2>
-        <p className="mb-8 text-slate-300">
+        <p className="mb-8 text-texto-suave">
           Puedes comunicarte conmigo por correo electrónico o teléfono.
         </p>
         <div className="flex flex-col justify-center gap-4 sm:flex-row">
@@ -40,11 +40,11 @@ export function Contact() {
             <a
               key={label}
               href={href}
-              className="inline-flex items-center justify-center gap-3 rounded-lg border border-cyan-400/20 bg-slate-950 px-5 py-4 text-slate-200 transition-colors hover:border-cyan-300/60 hover:text-cyan-200"
+              className="inline-flex items-center justify-center gap-3 rounded-lg border border-borde bg-superficie-alta px-5 py-4 text-texto transition-colors hover:border-acento hover:text-acento"
             >
-              <span className="h-5 w-5 text-cyan-300">{icon}</span>
+              <span className="h-5 w-5 text-acento">{icon}</span>
               <span className="text-left">
-                <span className="block text-xs text-slate-400">{label}</span>
+                <span className="block text-xs text-texto-suave">{label}</span>
                 <span className="font-medium">{value}</span>
               </span>
             </a>

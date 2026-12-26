@@ -37,7 +37,7 @@ export function Navbar() {
   }, [])
 
   return (
-    <nav id="top" className="bg-white shadow-md">
+    <nav id="top" className="border-b border-borde bg-negro-suave text-texto shadow-md">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           <div className="relative" ref={menuRef}>
@@ -46,10 +46,10 @@ export function Navbar() {
               aria-expanded={isMenuOpen}
               aria-controls="navbar-menu"
               onClick={() => setIsMenuOpen((open) => !open)}
-              className="flex items-center gap-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="flex items-center gap-2 rounded-md focus:outline-none focus:ring-2 focus:ring-acento"
             >
               <img className="h-8 w-auto" src={logo} alt="" />
-              <span className="text-xl font-bold text-gray-800">Mi portafolio</span>
+              <span className="text-xl font-bold text-texto">Mi portafolio</span>
               <svg
                 className={`h-4 w-4 transition-transform duration-200 ${isMenuOpen ? 'rotate-180' : ''}`}
                 fill="none"
@@ -64,14 +64,14 @@ export function Navbar() {
             {isMenuOpen && (
               <div
                 id="navbar-menu"
-                className="absolute left-0 z-50 mt-2 w-48 rounded-md bg-white py-1 shadow-lg ring-1 ring-black/5"
+                className="absolute left-0 z-50 mt-2 w-48 rounded-md border border-borde bg-superficie py-1 text-texto shadow-lg"
               >
                 {links.map(({ label, href }) => (
                   <a
                     key={href}
                     href={href}
                     onClick={() => setIsMenuOpen(false)}
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+                    className="block px-4 py-2 text-sm text-texto hover:bg-acento/10 hover:text-acento"
                   >
                     {label}
                   </a>

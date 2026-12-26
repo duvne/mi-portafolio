@@ -1,0 +1,14 @@
+@theme {
+  --color-negro-suave: #121212;
+  --color-texto: #ededed;
+  --color-texto-suave: #b8b8b8;
+  --color-acento: #c6f24e;
+  --color-superficie: #1b1b1b;
+  --color-superficie-alta: #242424;
+  --color-borde: #343434;
+}
+
+body {
+  background-color: var(--color-negro-suave);
+  color: var(--color-texto);
+}

@@ -22,7 +22,7 @@ const contactLinks = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-cyan-400/20 bg-slate-950 px-4 py-8 text-slate-300 sm:px-6 lg:px-8">
+    <footer className="border-t border-borde bg-negro-suave px-4 py-8 text-texto sm:px-6 lg:px-8">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 sm:flex-row">
         <p className="text-sm">
           &copy; {new Date().getFullYear()} Duvan Hernandez Villarreal
@@ -35,7 +35,7 @@ export function Footer() {
               target={label === 'GitHub' ? '_blank' : undefined}
               rel={label === 'GitHub' ? 'noreferrer' : undefined}
               aria-label={label}
-              className="flex items-center gap-2 rounded-lg border border-cyan-400/20 bg-slate-900 px-4 py-2 text-sm text-slate-200 transition-colors hover:border-cyan-300/60 hover:text-cyan-200"
+              className="flex items-center gap-2 rounded-lg border border-borde bg-superficie px-4 py-2 text-sm text-texto transition-colors hover:border-acento hover:text-acento"
             >
               <span className="h-5 w-5">{icon}</span>
               <span>{label}</span>

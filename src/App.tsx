@@ -8,9 +8,11 @@ import { Contact } from './components/sections/Contact.tsx'
 import { Experience } from './components/sections/Experience.tsx'
 import { Hero } from './components/sections/Hero.tsx'
 import { Projects } from './components/sections/Projects.tsx'
+import { useRevealAnimation } from './hooks/useDarkMode.ts'
 
 function App() {
   const isAboutPage = window.location.pathname === '/about'
+  useRevealAnimation()
 
   useEffect(() => {
     function scrollToHash() {
