@@ -2,6 +2,14 @@ import type { Project } from '../types/index.ts'
 
 export const projects: Project[] = [
   {
+    title: 'Catálogo Android de Los Simpson',
+    status: 'Completado',
+    description:
+      'Aplicación móvil para consultar personajes de Los Simpson consumiendo una API externa con Volley y paginación. Permite buscar personajes, visualizar detalles, frases y fotografías, navegar mediante Fragment y registrar solicitudes en el dispositivo. Incluye inicio de sesión y registro local con SharedPreferences, validación de formularios y persistencia de la información de usuario y solicitudes. Las solicitudes no se envían a un servidor ni existe autenticación remota.',
+    technologies: ['Java', 'Android', 'Gradle', 'Volley', 'RecyclerView', 'Picasso', 'SharedPreferences'],
+    repoUrl: 'https://github.com/duvne/Pcorte3',
+  },
+  {
     title: 'MusicAI — Clasificador visual de instrumentos',
     status: 'Completado',
     description:
