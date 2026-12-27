@@ -3,7 +3,7 @@ import logo from '../../assets/logo-pequeño.png'
 
 const links = [
   { label: 'Mi perfil', href: '/#hero' },
-  { label: 'Proyectos', href: '/#projects' },
+  { label: 'Proyectos', href: '/projects' },
   { label: 'Habilidades', href: '/#skills' },
   { label: 'Contacto', href: '/#contact' },
   { label: 'Experiencia', href: '/#experience' },

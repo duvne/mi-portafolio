@@ -8,10 +8,12 @@ import { Contact } from './components/sections/Contact.tsx'
 import { Experience } from './components/sections/Experience.tsx'
 import { Hero } from './components/sections/Hero.tsx'
 import { Projects } from './components/sections/Projects.tsx'
+import { ProjectGallery } from './components/sections/ProjectGallery.tsx'
 import { useRevealAnimation } from './hooks/useDarkMode.ts'
 
 function App() {
   const isAboutPage = window.location.pathname === '/about'
+  const isProjectsPage = window.location.pathname === '/projects'
   useRevealAnimation()
 
   useEffect(() => {
@@ -31,7 +33,7 @@ function App() {
     <Container>
       <Navbar />
       <main className="flex-grow">
-        {isAboutPage ? <About /> : (
+        {isProjectsPage ? <ProjectGallery /> : isAboutPage ? <About /> : (
           <>
             <Hero />
             <Projects />
