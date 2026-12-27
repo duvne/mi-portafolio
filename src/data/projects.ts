@@ -29,7 +29,7 @@ export const projects: Project[] = [
   },
   {
     title: 'VOLT Backend — Marketplace P2P de patinetas eléctricas',
-    status: 'Completado',
+    status: 'En proceso de mejora',
     image: '/images/projects/volt-marketplace.png',
     description:
       'Backend de marketplace construido con una arquitectura de cinco microservicios y un API Gateway. Incluye servicios para usuarios y autenticación, catálogo y flota, reservas y pagos, operaciones e incidencias, y comunicación. Utiliza MongoDB, JWT y BCrypt; los pagos están simulados.',

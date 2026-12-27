@@ -1,7 +1,7 @@
 export type Project = {
   title: string
   description: string
-  status?: 'En proceso' | 'Completado'
+  status?: 'En proceso' | 'En proceso de mejora' | 'Completado'
   image?: string
   technologies: string[]
   demoUrl?: string
