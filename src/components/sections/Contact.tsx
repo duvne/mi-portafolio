@@ -13,7 +13,7 @@ const contactMethods = [
   {
     label: 'Teléfono',
     value: '3024345556',
-    href: 'tel:302434556',
+    href: 'tel:3024345556',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
         <path
