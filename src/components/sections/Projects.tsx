@@ -14,7 +14,6 @@ export function Projects() {
             Algunos proyectos en los que he aplicado y sigo desarrollando mis conocimientos.
           </p>
         </header>
-
         <div className="mx-auto grid max-w-4xl gap-6">
           {projects.map((project) => (
             <ProjectCard key={project.title} project={project} />
