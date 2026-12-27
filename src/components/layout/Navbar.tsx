@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import logo from '../../assets/logo-pequeño.jpg'
+import logo from '../../assets/logo-pequeño.png'
 
 const links = [
   { label: 'Mi perfil', href: '/#hero' },
