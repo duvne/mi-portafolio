@@ -23,7 +23,7 @@ export function Hero() {
                 <div className="mx-auto max-w-3xl md:mx-0">
                     <p className="animar mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-acento">Portafolio personal</p>
                     <h1 className="mb-4 text-4xl font-bold sm:text-5xl animar">Bienvenido a mi portafolio</h1>
-                    <p className="animar-tarde mb-8 text-lg text-texto-suave">mi nombre es Duban Javier Hernandez Villarreal Soy un desarrollador full-stack apasionado por crear soluciones innovadoras.</p>
+                    <p className="animar-tarde mb-8 text-lg text-texto-suave">Mi nombre es Duvan Hernández Villarreal. Soy un desarrollador full-stack apasionado por crear soluciones innovadoras.</p>
                     <a href="#projects" className="animar-tarde inline-block rounded-lg bg-acento px-5 py-3 font-bold text-negro-suave transition-all duration-300 hover:-translate-y-1 hover:bg-acento/80">
                         Ver proyectos
                     </a>
