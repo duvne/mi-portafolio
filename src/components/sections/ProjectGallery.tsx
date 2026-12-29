@@ -1,15 +1,16 @@
 import { projects } from '../../data/projects.ts'
+import { AnimatedHeading } from '../common/AnimatedHeading.tsx'
 
 export function ProjectGallery() {
   return (
     <section className="bg-negro-suave px-4 py-16 text-texto sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <header data-reveal className="mb-12 text-center">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-acento">
+          <p className="subtitulo-glow mb-3 text-xs font-bold uppercase tracking-[0.3em] text-acento">
             Galería
           </p>
-          <h1 className="mb-4 text-3xl font-bold sm:text-4xl">Proyectos en detalle</h1>
-          <p className="mx-auto max-w-2xl leading-relaxed text-texto-suave">
+          <AnimatedHeading as="h1" className="mb-4 text-3xl font-bold sm:text-4xl" text="Proyectos en detalle" />
+          <p className="subtitulo-glow mx-auto max-w-2xl leading-relaxed text-texto-suave">
             Capturas y detalles de las aplicaciones que he desarrollado.
           </p>
         </header>
@@ -49,7 +50,7 @@ export function ProjectGallery() {
 
               <div className="p-6">
                 <div className="mb-4 flex items-start justify-between gap-4">
-                  <h2 className="text-xl font-bold">{project.title}</h2>
+                  <AnimatedHeading className="text-xl font-bold" text={project.title} />
                   {project.status && (
                     <span className="shrink-0 rounded-full border border-acento/60 bg-acento/10 px-3 py-1 text-xs font-semibold text-acento">
                       {project.status}
@@ -57,7 +58,7 @@ export function ProjectGallery() {
                   )}
                 </div>
 
-                <p className="mb-5 leading-relaxed text-texto-suave">{project.description}</p>
+                <p className="subtitulo-glow mb-5 leading-relaxed text-texto-suave">{project.description}</p>
 
                 <ul className="mb-6 flex flex-wrap gap-2" aria-label="Tecnologías utilizadas">
                   {project.technologies.map((technology) => (

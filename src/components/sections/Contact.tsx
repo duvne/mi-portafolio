@@ -1,3 +1,5 @@
+import { AnimatedHeading } from '../common/AnimatedHeading.tsx'
+
 const contactMethods = [
   {
     label: 'Correo',
@@ -40,9 +42,9 @@ export function Contact() {
   return (
     <section id="contact" className="bg-negro-suave px-4 py-16 text-texto sm:px-6 lg:px-8">
       <div data-reveal className="mx-auto max-w-4xl rounded-2xl border border-borde bg-superficie px-6 py-10 text-center shadow-xl shadow-black/20 sm:px-10">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-acento">Hablemos</p>
-        <h2 className="mb-4 text-3xl font-bold">Contacto</h2>
-        <p className="mb-8 text-texto-suave">
+        <p className="subtitulo-glow mb-3 text-xs font-bold uppercase tracking-[0.3em] text-acento">Hablemos</p>
+        <AnimatedHeading className="mb-4 text-3xl font-bold" text="Contacto" />
+        <p className="subtitulo-glow mb-8 text-texto-suave">
           Puedes comunicarte conmigo por correo electrónico o teléfono.
         </p>
         <div className="flex flex-col justify-center gap-4 sm:flex-row">
