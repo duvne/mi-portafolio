@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import './styles/globals.css'
 import { Container } from './components/layout/Container.tsx'
 import { Footer } from './components/layout/Footer.tsx'
@@ -43,6 +44,7 @@ function App() {
         )}
       </main>
       <Footer />
+      <Analytics />
     </Container>
   )
 }
