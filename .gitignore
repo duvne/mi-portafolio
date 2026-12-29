@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local modernization assessment artifacts
+.github/modernize/.memory/
+.github/modernize/.runtime/
+.github/modernize/reports/
