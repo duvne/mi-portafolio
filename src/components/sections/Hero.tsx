@@ -23,11 +23,20 @@ export function Hero() {
                 <img src={profileImage} alt="Duvan junto a su madre" className="animar mx-auto h-48 w-48 rounded-full border-4 border-acento object-cover shadow-lg shadow-black/30 sm:h-56 sm:w-56 md:mx-auto md:h-64 md:w-64" />
                 <div className="mx-auto max-w-3xl md:mx-0">
                     <p className="subtitulo-glow mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-acento">Portafolio personal</p>
-                    <AnimatedHeading as="h1" className="mb-4 text-4xl font-bold sm:text-5xl" text="Bienvenido a mi portafolio" />
-                    <p className="subtitulo-glow mb-8 text-lg text-texto-suave">Mi nombre es Duvan Hernández Villarreal. Soy un desarrollador full-stack apasionado por crear soluciones innovadoras.</p>
-                    <a href="#projects" className="animar-tarde inline-block rounded-lg bg-acento px-5 py-3 font-bold text-negro-suave transition-all duration-300 hover:-translate-y-1 hover:bg-acento/80">
-                        Ver proyectos
-                    </a>
+                    <AnimatedHeading as="h1" className="mb-4 text-4xl font-bold sm:text-5xl" text="Duvan Hernández Villarreal" />
+                    <p className="subtitulo-glow mb-8 text-lg text-texto-suave">Desarrollador Full-Stack Junior en busca de oportunidades para crear soluciones web y móviles.</p>
+                    <div className="animar-tarde flex flex-wrap justify-center gap-3 md:justify-start">
+                        <a href="#contact" className="inline-block rounded-lg bg-acento px-5 py-3 font-bold text-negro-suave transition-all duration-300 hover:-translate-y-1 hover:bg-acento/80">
+                            Contáctame
+                        </a>
+                        <a
+                            href="/hoja-de-vida-duvan-hernandez-villarreal.pdf"
+                            download
+                            className="inline-block rounded-lg border border-acento px-5 py-3 font-bold text-acento transition-all duration-300 hover:-translate-y-1 hover:bg-acento/10"
+                        >
+                            Descargar hoja de vida
+                        </a>
+                    </div>
                 </div>
             </div>
             <div data-reveal className="mx-auto mt-12 max-w-7xl rounded-2xl border border-borde bg-superficie px-6 py-12 text-center shadow-xl shadow-black/20 transition-shadow duration-300 hover:border-acento/50 hover:shadow-2xl hover:shadow-acento/5 sm:px-10">
