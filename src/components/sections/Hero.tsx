@@ -20,7 +20,7 @@ export function Hero() {
     return (
         <section id="hero" className="bg-negro-suave px-4 py-20 text-texto sm:px-6 lg:px-8">
             <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 rounded-2xl border border-borde bg-superficie px-6 py-12 text-center shadow-2xl shadow-black/20 sm:px-10 sm:py-16 md:grid-cols-[minmax(220px,0.8fr)_1.2fr] md:gap-14 md:text-left">
-                <img src={profileImage} alt="Duvan junto a su madre" className="animar mx-auto h-48 w-48 rounded-full border-4 border-acento object-cover shadow-lg shadow-black/30 sm:h-56 sm:w-56 md:mx-auto md:h-64 md:w-64" />
+                <img src={profileImage} alt="Duvan Hernández Villarreal" className="animar mx-auto h-48 w-48 rounded-full border-4 border-acento object-cover shadow-lg shadow-black/30 sm:h-56 sm:w-56 md:mx-auto md:h-64 md:w-64" />
                 <div className="mx-auto max-w-3xl md:mx-0">
                     <p className="subtitulo-glow mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-acento">Portafolio personal</p>
                     <AnimatedHeading as="h1" className="mb-4 text-4xl font-bold sm:text-5xl" text="Duvan Hernández Villarreal" />
